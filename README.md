@@ -39,7 +39,7 @@ The **offer email** is assembled from the answers: a paragraph for each chosen s
 
 | Expo | Couples reached | Notes |
 |---|---|---|
-| Mórahalom, 2026 | 25% of visiting couples | Low overall attendance; 20% of the couples we reached have already signed a contract with us |
+| Dél-Alföldi Esküvő Kiállítás, Mórahalom, October 2026 | 25% of visiting couples | Low overall attendance; 20% of the couples we reached have already signed a contract with us |
 | Őszi Menyegző Kiállítás, Szeged, November 2026 | 24 couples | First expo with automatic statistics; attendance figures and bookings still pending |
 
 ## Technical highlights
@@ -48,6 +48,7 @@ The **offer email** is assembled from the answers: a paragraph for each chosen s
 - Landscape iPad layout where the photo rounds never scroll (`100dvh`-based frame); only the form page may scroll.
 - Touch targets of at least 44 px, Hungarian copy that says "tap" rather than "click".
 - Automatic reset to the start screen after 90 seconds of inactivity, so the next couple never sees someone else's answers. The reset is postponed while an email is being sent or the screen is off.
+- The email field has autocomplete, autocorrect and autocapitalisation turned off, so the shared iPad never suggests a previous couple's address. It opens the email keyboard and validates the format, showing a friendly error message if the address looks wrong.
 - Double-tap protection: a tap locks the round until the next one appears, and the result screen ignores taps for 1.5 s.
 
 **No backend**
@@ -84,6 +85,10 @@ fonts/              self-hosted fonts
 Open `index.html` in a browser — no installation needed. Add `?debug` to the URL to see the current viewport size, which helps when checking the no-scroll layout at tablet sizes.
 
 The only setting that changes between expos is the expo name in `script.js` (`KIALLITAS`). It is used both in the email subject and in the statistics. Between expos it is set to `Demo`, so test runs of the live demo never mix with real expo statistics.
+
+## How it was built
+
+I built this project with an AI coding assistant (Claude Code). I defined the requirements and constraints, made the design and product decisions, reviewed every proposed change as a diff before approving it, and tested the quiz on the iPad and live at expos. Commits co-authored with Claude are marked in the history.
 
 ## Next steps
 
