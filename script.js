@@ -77,7 +77,7 @@ const progressBar = document.getElementById('progress-bar');
 const progressSzegmensek = document.querySelectorAll('#progress-bar span');
 const INAKTIV_MS = 90000; // teszthez 5000
 let inaktivitasIdozito;
-const KIALLITAS = 'Őszi Menyegző Kiállítás Szeged'; // minden kiállítás előtt át kell írni
+const KIALLITAS = 'Demo'; // kiállítás előtt a kiállítás nevére, utána vissza 'Demo'-ra
 const NAPLO_URL = 'https://script.google.com/macros/s/AKfycbwxuFzNzUa4kQB4C0YLD1FPShDVAyzyT2OGALtTYPQ06bIo3sF7PyuyXuom0UAcS2tKfw/exec'; // a Google Apps Script webapp URL-je
 
 function naploz(sor) {
