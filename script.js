@@ -264,6 +264,7 @@ kuldesGomb.addEventListener('click', () => {
 
     emailjs.send(EMAILJS_SERVICE, EMAILJS_TEMPLATE, {
         to_email: email,
+        kiallitas: KIALLITAS,
         ev: ev,
         honap: honapNev,
         kesobb: kesobb,
